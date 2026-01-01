@@ -194,5 +194,3 @@ Example log:
 - Metrics validated via `/api/metrics/minutes`
 
 Screenshots of Postman requests and Redis output are included in the submission.
-
-submission
